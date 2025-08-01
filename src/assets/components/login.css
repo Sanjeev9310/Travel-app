@@ -1,0 +1,30 @@
+.login-section{
+    width:100vw;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form-section{
+    display:flex;
+    flex-direction: column;
+    row-gap: 1.4rem;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+    border:solid 2px rgb(23, 24, 24);
+    border-radius: 5px;
+    padding:1rem;
+    background-color: white;
+}
+.form-section div{
+    display:flex;
+    flex-direction: column;
+    row-gap:0.5rem;
+}
+.submit-btn{
+    background-color:#136af6 ;
+
+}

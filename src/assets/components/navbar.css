@@ -1,0 +1,44 @@
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css');
+
+.nav-section{
+    width:100vw;
+    height:60px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(241, 176, 56);
+    position:relative;
+}
+.main-title{
+    font-size: 1.7rem;
+    color:black;
+    font-weight: 800;
+    padding-left: 0.8rem;
+}
+.nav-heading{
+    padding-right: 2rem;
+    
+}
+.nav-link{
+    font-size:1.3rem ;
+    transition: 0.3s;
+        
+}
+.nav-link:hover{
+    font-size:1.22rem;
+    color:rgb(27, 138, 241);
+}
+ul{
+    display: flex;
+    column-gap: 3.5rem;
+    list-style: none;
+}
+.login-btn{
+    border:solid 2px black;
+    background-color:#17deec ;
+    font-size: 1.3rem;
+}
+.login-btn a{
+    text-decoration: none;
+}
+
